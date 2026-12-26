@@ -1,0 +1,6 @@
+// expect: true
+// expect: false
+fn main() {
+    print(1 < 2)
+    print(2 < 1)
+}

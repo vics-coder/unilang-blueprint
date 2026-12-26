@@ -1,0 +1,10 @@
+// expect: 3
+// expect: 2
+// expect: 1
+fn main() {
+    var i = 3
+    while i > 0 {
+        print(i)
+        i = i - 1
+    }
+}

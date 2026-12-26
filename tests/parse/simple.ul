@@ -1,0 +1,9 @@
+// korpus snapshot parse (dump AST)
+fn main() {
+    var total = 0
+    let flag = true
+    if flag {
+        total += 2
+    }
+    print(total)
+}

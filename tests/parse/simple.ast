@@ -1,0 +1,16 @@
+program
+  fn name=main span=2:1..9:1
+    block span=2:11..9:1
+      stmt binding mutable=true name=total span=3:5..3:17
+        expr lit int=0 span=3:17..3:17
+      stmt binding mutable=false name=flag span=4:5..4:19
+        expr lit bool=true span=4:16..4:19
+      expr if span=5:5..7:5
+        expr ident=flag span=5:8..5:11
+        block span=5:13..7:5
+          stmt assign op="+=" span=6:9..6:18
+            expr ident=total span=6:9..6:13
+            expr lit int=2 span=6:18..6:18
+      expr call span=8:5..8:10
+        expr ident=print span=8:5..8:9
+        expr ident=total span=8:11..8:15

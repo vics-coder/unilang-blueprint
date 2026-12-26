@@ -1,0 +1,4 @@
+// error: UL0013 @ 3
+fn main() {
+    if p { x: 1 } { print(1) }
+}

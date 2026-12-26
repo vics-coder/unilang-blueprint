@@ -1,0 +1,4 @@
+// error: UL0100 @ 3
+fn main() {
+    print(zzz)
+}
