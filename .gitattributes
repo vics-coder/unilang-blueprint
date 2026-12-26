@@ -1,0 +1,4 @@
+.agent/journal.jsonl merge=union
+CHANGELOG.md merge=union
+PROGRESS.md merge=union
+.githooks/* text eol=lf
