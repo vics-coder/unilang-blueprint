@@ -1,0 +1,20 @@
+[package]
+name = "unilang-driver"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+# Pipeline frontend->codegen; dep path internal workspace.
+unilang-diagnostics = { path = "../diagnostics" }
+unilang-syntax = { path = "../syntax" }
+unilang-semantic = { path = "../semantic" }
+unilang-codegen-ll = { path = "../codegen-ll" }
+
+[[bin]]
+name = "ulc"
+path = "src/main.rs"
+
+[lints]
+workspace = true

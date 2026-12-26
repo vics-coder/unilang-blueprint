@@ -1,0 +1,12 @@
+// expect: 2500
+fn main() {
+    var i = 1
+    var total = 0
+    while i <= 99 {
+        if i % 2 == 1 {
+            total += i
+        }
+        i += 1
+    }
+    print(total)
+}
