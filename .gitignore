@@ -1,0 +1,8 @@
+/target/
+/.agent/context.db
+/.agent/context.db.tmp
+__pycache__/
+.env
+*.key
+*.pem
+/compiler/driver/*.ll

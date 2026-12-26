@@ -1,0 +1,33 @@
+[workspace]
+resolver = "3"
+members = [
+    "compiler/diagnostics",
+    "compiler/syntax",
+    "compiler/semantic",
+    "compiler/codegen-ll",
+    "compiler/driver",
+]
+
+[workspace.package]
+edition = "2024"
+version = "0.0.0"
+license = "TBD"
+repository = "TBD"
+
+[workspace.lints.rust]
+# Input pengguna tidak boleh membuat compiler panic (AGENT.md): larangan
+# unwrap/expect pada jalur yang dipengaruhi input pengguna diberlakukan lewat
+# review dan clippy::unwrap_used / clippy::expect_used di bawah.
+missing_docs = "warn"
+
+[workspace.lints.clippy]
+unwrap_used = "deny"
+expect_used = "deny"
+panic = "deny"
+print_stderr = "allow" # CLI memang menulis ke stderr
+dbg_macro = "deny"
+todo = "deny"
+unimplemented = "deny"
+
+[profile.release]
+debug = true # debug symbol sejak awal (F3-09), biaya kecil
