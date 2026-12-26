@@ -1,0 +1,14 @@
+[package]
+name = "unilang-semantic"
+edition.workspace = true
+version.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[dependencies]
+# AST dan span (frontend sintaks) serta diagnostic berkode; dep path internal.
+unilang-diagnostics = { path = "../diagnostics" }
+unilang-syntax = { path = "../syntax" }
+
+[lints]
+workspace = true
